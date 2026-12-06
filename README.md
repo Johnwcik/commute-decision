@@ -40,3 +40,9 @@ python -m unittest test_server -v
 ## License
 
 MIT
+
+## Glama MCP Server Listing
+
+[![commute-decision MCP server](https://glama.ai/mcp/servers/Johnwcik/commute-decision/badges/score.svg)](https://glama.ai/mcp/servers/Johnwcik/commute-decision)
+
+Browse tools, check the quality score, and test this server online with [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
