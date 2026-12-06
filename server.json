@@ -1,8 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.johnwcik/commute-decision",
-  "title": "Commute Decision",
-  "description": "Scored walk/bike/transit/car commute recommendation from your weather data and distance. Offline.",
+  "name": "io.github.Johnwcik/commute-decision",
+  "description": "Scored commute-mode advice (walk/bike/transit/car) from your weather data and distance. Offline.",
   "version": "1.0.0",
   "repository": {
     "url": "https://github.com/Johnwcik/commute-decision",
