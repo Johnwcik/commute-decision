@@ -46,3 +46,14 @@ MIT
 [![commute-decision MCP server](https://glama.ai/mcp/servers/Johnwcik/commute-decision/badges/score.svg)](https://glama.ai/mcp/servers/Johnwcik/commute-decision)
 
 Browse tools, check the quality score, and test this server online with [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
+
+## Hosted version (no install needed)
+
+The same decision logic also runs as a hosted Apify Actor, if you would
+rather not install anything locally:
+
+- Actor page: https://apify.com/money-maker-2026/commute-decision
+- Standby mode, JSON output, pay per decision event.
+
+This repository is the open-source MCP server; the hosted Actor is the paid
+convenience version of the same code.
